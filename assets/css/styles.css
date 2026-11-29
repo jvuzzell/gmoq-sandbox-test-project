@@ -1,3 +1,4 @@
 body { font-family: var(--font-body, system-ui); font-size: var(--font-size-md, 16px); line-height: var(--line-height-body, 1.5); background: var(--color-background, #fff8ee); color: var(--color-text, #243044); }
 main { max-width: 640px; margin: 10vh auto; padding: var(--spacing-lg, 24px); }
 button { background: var(--color-primary, #b83b30); color: var(--color-on-primary, white); padding: var(--spacing-sm, 8px) var(--spacing-md, 16px); border: 0; border-radius: var(--radius-md, 8px); font: inherit; }
+.home-image { display: block; width: 100%; height: auto; margin: var(--spacing-md, 16px) 0; border-radius: var(--radius-lg, 12px); }
