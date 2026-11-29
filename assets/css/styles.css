@@ -2,3 +2,11 @@ body { font-family: var(--font-body, system-ui); font-size: var(--font-size-md, 
 main { max-width: 640px; margin: 10vh auto; padding: var(--spacing-lg, 24px); }
 button { background: var(--color-primary, #b83b30); color: var(--color-on-primary, white); padding: var(--spacing-sm, 8px) var(--spacing-md, 16px); border: 0; border-radius: var(--radius-md, 8px); font: inherit; }
 .home-image { display: block; width: 100%; height: auto; margin: var(--spacing-md, 16px) 0; border-radius: var(--radius-lg, 12px); }
+
+/* A brief wave pulse; the diagram remains readable without motion. */
+.doppler-wave { animation: doppler-pulse 1.4s ease-in-out 3; }
+.doppler-wave:nth-child(2) { animation-delay: 0.12s; }
+.doppler-wave:nth-child(3) { animation-delay: 0.24s; }
+.doppler-wave:nth-child(4) { animation-delay: 0.36s; }
+@keyframes doppler-pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+@media (prefers-reduced-motion: reduce) { .doppler-wave { animation: none; } }
